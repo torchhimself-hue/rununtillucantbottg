@@ -85,7 +85,7 @@ def callback(call):
 <i>3. дополнение к роли. <b>(пример: гонщик - новичок; ВАГ - инфлюенсер)</b>.</i>
 <i>4. кратко о роли. <b>(характер, важные моменты)</b>.</i>
 <i>5. фото 16:9.</i> код: собак
-            """,
+            """
             chat_id=call.message.chat.id,
             message_id=call.message.message_id,
             reply_markup=markup,
@@ -125,14 +125,14 @@ def callback(call):
     elif call.data == "back":
         markup = types.InlineKeyboardMarkup()
 
-        markup.add(types.InlineKeyboardButton("правила", callback_data="rules"))
-        markup.add(types.InlineKeyboardButton("сюжет", callback_data="story"))
-        markup.add(types.InlineKeyboardButton("шаблон анкет", callback_data="template"))
-        markup.add(types.InlineKeyboardButton("faq", callback_data="faq"))
-        markup.add(types.InlineKeyboardButton("связаться с владельцем", callback_data="own"))
+        markup.add(types.InlineKeyboardButton("🛞 правила", callback_data="rules"))
+        markup.add(types.InlineKeyboardButton("🏍 сюжет", callback_data="story"))
+        markup.add(types.InlineKeyboardButton("✨ шаблон анкет", callback_data="template"))
+        markup.add(types.InlineKeyboardButton("🕶 faq", callback_data="faq"))
+        markup.add(types.InlineKeyboardButton("🔥 связаться с владельцем", callback_data="own"))
 
         bot.edit_message_text(
-            "здесь вы можете ознакомиться с <i>базовой</i> информацией перед вступлением. просим внимательно читать, в особенности сюжет. если имеются какие-либо вопросы - обращайтесь к владельцу! с радостью вам поможем.",
+            "здесь вы можете ознакомиться с важной информацией перед вступлением✨",
             chat_id=call.message.chat.id,
             message_id=call.message.message_id,
             reply_markup=markup,
